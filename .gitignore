@@ -1,0 +1,13 @@
+# Ignore environment variables (API Keys)
+.env
+
+# Ignore Python virtual environments
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local database cache
+chroma_db/
